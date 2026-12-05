@@ -16,9 +16,8 @@ I'm Tomaz.
 
 ### ✦ Academic Background
 
-- **Technology Degree in Systems Analysis and Development** — PUC Minas _(Completed)_
-- **Bachelor's Degree in Software Engineering** — Estácio _(In progress)_
-- **Executive MBA in Capital Markets and Derivatives** — PUC Minas _(In progress)_
+- **Technology Degree in Systems Analysis and Development** 
+- **Bachelor's Degree in Software Engineering** 
 
 
 ---
